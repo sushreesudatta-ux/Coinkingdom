@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kingdom Reign</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="default">
+
+  <!-- === MENU SCREEN === -->
+  <div id="menu-screen">
+    <h1>Kingdom Reign</h1>
+    <input type="text" id="ruler-name" placeholder="Ruler Name" />
+    <input type="text" id="kingdom-name" placeholder="Kingdom Name" />
+    <button id="start-button">Start Game</button>
+    <button id="how-to-play-button">How to Play</button>
+  </div>
+
+  <!-- === HOW TO PLAY SCREEN === -->
+  <div id="info-screen" style="display: none;">
+    <h2>How to Play</h2>
+    <p>Make decisions to manage your kingdom’s morale, gold, and food. Your choices shape your legacy.</p>
+    <button onclick="document.getElementById('info-screen').style.display='none'">Back</button>
+  </div>
+
+  <!-- === STATS BAR === -->
+  <div id="stats">
+    <div>Morale: <span id="morale">100</span></div>
+    <div>Gold: <span id="gold">100</span></div>
+    <div>Food: <span id="food">100</span></div>
+    <div>Tax Rate: <span id="tax-rate">Low</span></div>
+    <div>Reputation: <span id="rep">50</span></div>
+    <div>Population: <span id="population">1000</span></div>
+    <button id="mute-toggle">🔊</button>
+    <button id="fullscreen-toggle">⛶</button>
+  </div>
+
+  <!-- === MAILMAN & LETTER === -->
+  <div id="mailman-container">
+    <img src="mailman.png" alt="Mailman" />
+  </div>
+  <div id="letter">
+    <img src="letter.png" alt="Letter" />
+  </div>
+
+  <!-- === QUESTION UI === -->
+  <div id="question-ui" style="display: none;"></div>
+
+  <!-- === NOTIFICATION BANNER === -->
+  <div id="notification-banner"></div>
+
+  <!-- === ENDGAME OVERLAY === -->
+  <div id="endgame-overlay" style="display: none;">
+    <h2 id="ending-text"></h2>
+    <div id="history-log"></div>
+    <button id="replay-button">Play Again</button>
+  </div>
+
+  <script src="game.js" defer></script>
+</body>
+</html>
